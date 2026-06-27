@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "msa-planning-toolkit"
+version = "0.0.1"
+description = "Open utilities for planning JWST NIRSpec MSA observations (shutter geometry, trace/gap prediction, dither optimization, lensed survey area)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Seiji Fujimoto" }]
+keywords = ["JWST", "NIRSpec", "MSA", "spectroscopy", "astronomy", "observation planning"]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Astronomy",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/sfseiji/msa-planning-toolkit"
+Issues = "https://github.com/sfseiji/msa-planning-toolkit/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
